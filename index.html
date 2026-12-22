@@ -1,0 +1,2153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devas Pharmaceuticals Private Limited | Quality | Excellence | Trust</title>
+
+  <!-- Transparent Devas Red & Gold Caduceus + Flute Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fef08a'/%3E%3Cstop offset='50%25' stop-color='%23f59e0b'/%3E%3Cstop offset='100%25' stop-color='%23b45309'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ef4444'/%3E%3Cstop offset='50%25' stop-color='%23c8102e'/%3E%3Cstop offset='100%25' stop-color='%237f1d1d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='14' r='4.5' fill='url(%23g)'/%3E%3Crect x='48' y='17' width='4' height='68' rx='2' fill='url(%23r)' stroke='url(%23g)' stroke-width='1.2'/%3E%3Cpath d='M48 24C37 14 23 14 14 22c6 2 10 4 6 6 6 0 10 1 6 3 7 0 14-1 22-2zM52 24C63 14 77 14 86 22c-6 2-10 4-6 6-6 0-10 1-6 3-7 0-14-1-22-2z' fill='url(%23r)' stroke='url(%23g)' stroke-width='1.4'/%3E%3Cpath d='M47 32c-8 0-9 8-1 12 9 4 10 13 0 18-8 4-7 12 1 16M53 32c8 0 9 8 1 12-9 4-10 13 0 18 8 4 7 12-1 16' fill='none' stroke='url(%23g)' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M47 32c-8 0-9 8-1 12 9 4 10 13 0 18-8 4-7 12 1 16M53 32c8 0 9 8 1 12-9 4-10 13 0 18 8 4 7 12-1 16' fill='none' stroke='url(%23r)' stroke-width='2.6' stroke-linecap='round'/%3E%3Cg transform='rotate(-22 50 58)'%3E%3Crect x='16' y='54.5' width='68' height='6.5' rx='3' fill='url(%23g)' stroke='%2392400e' stroke-width='0.9'/%3E%3Crect x='23' y='54.5' width='5' height='6.5' fill='%23c8102e'/%3E%3Crect x='66' y='54.5' width='6' height='6.5' fill='%23c8102e'/%3E%3Ccircle cx='37' cy='57.7' r='1.3' fill='%23111827'/%3E%3Ccircle cx='45' cy='57.7' r='1.3' fill='%23111827'/%3E%3Ccircle cx='53' cy='57.7' r='1.3' fill='%23111827'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            serifbrand: ['Cinzel', 'serif'],
+          },
+          colors: {
+            crimson: {
+              50: '#fff1f3',
+              100: '#ffe0e5',
+              200: '#ffc7d0',
+              500: '#e11d48',
+              600: '#c8102e',
+              700: '#a30b24',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      background-color: #ffffff;
+      color: #0f172a;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #c8102e; }
+
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #c8102e, #f59e0b, #0284c7);
+      z-index: 60;
+      transition: width 0.08s ease-out;
+    }
+
+    .glass-light {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .card-shadow {
+      box-shadow: 0 20px 50px -15px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+    }
+
+    .devas-wordmark {
+      color: #c8102e;
+      text-shadow:
+        0 1px 0 #f59e0b,
+        0 -0.5px 0 #fbbf24,
+        0.5px 0 0 #d97706,
+        -0.5px 0 0 #d97706;
+    }
+
+    /* Animated Gradient Menu Bar & Navigation Links */
+    @keyframes navDropIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes mobileMenuSlide {
+      0% { opacity: 0; transform: translateY(-10px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .nav-entrance {
+      animation: navDropIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .menu-gradient-bg {
+      background: linear-gradient(
+        115deg,
+        rgba(255, 255, 255, 0.96) 0%,
+        rgba(255, 241, 243, 0.93) 34%,
+        rgba(240, 249, 255, 0.93) 68%,
+        rgba(255, 251, 235, 0.95) 100%
+      );
+      background-size: 240% 240%;
+      animation: gradientFlow 9s ease infinite;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .nav-link {
+      position: relative;
+      padding: 0.45rem 0.68rem;
+      border-radius: 0.75rem;
+      transition: color 0.25s ease, background 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0.68rem;
+      right: 0.68rem;
+      bottom: 0.2rem;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #c8102e, #f59e0b, #0284c7);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-link:hover {
+      color: #c8102e;
+      background: linear-gradient(135deg, rgba(255, 241, 243, 0.9), rgba(255, 251, 235, 0.9));
+      transform: translateY(-1.5px);
+      box-shadow: 0 4px 12px -4px rgba(200, 16, 46, 0.16);
+    }
+    .nav-link:hover::after,
+    .nav-link.active-nav::after {
+      transform: scaleX(1);
+    }
+    .nav-link.active-nav {
+      color: #c8102e;
+      font-weight: 600;
+      background: linear-gradient(135deg, rgba(255, 241, 243, 0.95), rgba(240, 249, 255, 0.9));
+    }
+    #mobileMenu:not(.hidden) {
+      animation: mobileMenuSlide 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Colourful Aurora & Animated Gradient Effects */
+    @keyframes auroraDriftA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      33% { transform: translate(45px, -30px) scale(1.12); }
+      66% { transform: translate(-25px, 35px) scale(0.95); }
+    }
+    @keyframes auroraDriftB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      40% { transform: translate(-50px, 25px) scale(1.15); }
+      75% { transform: translate(30px, -35px) scale(0.92); }
+    }
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    @keyframes energySweep {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(220%); }
+    }
+    .aurora-blob-1 { animation: auroraDriftA 14s ease-in-out infinite; }
+    .aurora-blob-2 { animation: auroraDriftB 17s ease-in-out infinite; }
+    .aurora-blob-3 { animation: auroraDriftA 20s ease-in-out infinite reverse; }
+
+    .animated-gradient-border {
+      background-size: 220% 220%;
+      animation: gradientFlow 6s ease infinite;
+    }
+    .animated-gradient-text {
+      background-size: 220% auto;
+      animation: gradientFlow 5s ease infinite;
+    }
+    .energy-bar-sweep {
+      animation: energySweep 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    /* 3D FLIP CARDS WITH ANIMATED IMAGE BACKGROUNDS (#therapies) */
+    .flip-card {
+      perspective: 1400px;
+      height: 375px;
+      cursor: pointer;
+    }
+    @media (min-width: 1024px) {
+      .flip-card { height: 400px; }
+    }
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    @media (hover: hover) {
+      .flip-card:hover .flip-inner {
+        transform: rotateY(180deg);
+      }
+    }
+    .flip-card.is-flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-front,
+    .flip-back {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.5rem;
+      overflow: hidden;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Hero Video Carousel Slides */
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 1.1s cubic-bezier(0.16, 1, 0.3, 1), visibility 1.1s;
+    }
+    .hero-slide.active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 1;
+    }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      50% { transform: scale(1.09) translate3d(-1.5%, -1%, 0); }
+      100% { transform: scale(1) translate3d(0, 0, 0); }
+    }
+    .ken-burns { animation: kenBurns 18s ease-in-out infinite; }
+
+    .anim-card {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.3s ease;
+    }
+    .anim-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+      transform: skewX(-20deg);
+      transition: left 0.75s ease;
+      pointer-events: none;
+      z-index: 20;
+    }
+    @media (hover: hover) {
+      .anim-card:hover::after { left: 140%; }
+      .anim-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 26px 60px -15px rgba(15, 23, 42, 0.14);
+      }
+    }
+
+    .tilt-wrapper { perspective: 1200px; }
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .tilt-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        520px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(200, 16, 46, 0.1),
+        transparent 45%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      z-index: 1;
+    }
+    @media (hover: hover) {
+      .tilt-card:hover::before { opacity: 1; }
+      .tilt-depth-1 { transform: translateZ(24px); }
+      .tilt-depth-2 { transform: translateZ(42px); }
+    }
+
+    /* Scroll-to-View Choreography */
+    .scroll-anim {
+      opacity: 0;
+      filter: blur(8px);
+      will-change: transform, opacity, filter;
+      transition:
+        opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+        filter 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-up { transform: translateY(40px) scale(0.97); }
+    .reveal-left { transform: translateX(-44px) scale(0.97); }
+    .reveal-right { transform: translateX(44px) scale(0.97); }
+    .reveal-zoom { transform: scale(0.92); }
+    .reveal-3d {
+      transform: perspective(1000px) rotateX(16deg) translateY(40px) scale(0.95);
+      transform-origin: center bottom;
+    }
+
+    @media (max-width: 639px) {
+      .reveal-left, .reveal-right {
+        transform: translateY(32px) scale(0.97);
+      }
+    }
+
+    .scroll-anim.in-view {
+      opacity: 1;
+      filter: blur(0px);
+      transform: perspective(1000px) rotateX(0deg) translate3d(0, 0, 0) scale(1);
+    }
+
+    .delay-75 { transition-delay: 75ms; }
+    .delay-150 { transition-delay: 150ms; }
+    .delay-225 { transition-delay: 225ms; }
+    .delay-300 { transition-delay: 300ms; }
+
+    .pipeline-bar-fill {
+      width: 0%;
+      transition: width 1.15s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .in-view .pipeline-bar-fill {
+      width: var(--target-width, 60%);
+    }
+
+    @keyframes mapBorderPulse {
+      0%, 100% { box-shadow: 0 24px 60px -15px rgba(200, 16, 46, 0.16), 0 0 0 1px rgba(200, 16, 46, 0.15); }
+      50% { box-shadow: 0 28px 70px -12px rgba(2, 132, 199, 0.22), 0 0 0 2px rgba(2, 132, 199, 0.24); }
+    }
+    .map-animated-frame {
+      animation: mapBorderPulse 5s ease-in-out infinite;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-float { animation: floatSlow 5s ease-in-out infinite; }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-spin-slow { animation: spinSlow 14s linear infinite; }
+    .group:hover .hover-spin { animation: spinSlow 6s linear infinite; }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.9); opacity: 0.75; }
+      100% { transform: scale(1.75); opacity: 0; }
+    }
+    .animate-pulse-ring { animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite; }
+
+    @keyframes ecgDraw {
+      0% { stroke-dashoffset: 120; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .ecg-line {
+      stroke-dasharray: 120;
+      animation: ecgDraw 2.4s linear infinite;
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    .animate-breathe { animation: breathe 3s ease-in-out infinite; }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 32s linear infinite;
+    }
+    .animate-marquee:hover { animation-play-state: paused; }
+
+    .media-zoom img {
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .media-zoom:hover img { transform: scale(1.08); }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson-600 selection:text-white">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- ==================== STICKY NAVBAR WITH ANIMATED GRADIENT MENU & STATIC TRANSPARENT LOGO ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 nav-entrance">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <!-- Animated Gradient Border Shell -->
+      <div class="mt-2.5 sm:mt-3 p-[1.5px] rounded-2xl bg-gradient-to-r from-rose-300/75 via-amber-300/80 to-sky-300/75 animated-gradient-border card-shadow">
+        <div class="rounded-[15px] menu-gradient-bg px-3.5 sm:px-5 py-2 sm:py-2.5 flex items-center justify-between gap-2">
+
+          <!-- EASY LOGO REPLACE: Put your transparent "logo.png" in the same folder as index.html (static, no animation) -->
+          <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 shrink-0 min-w-0 bg-transparent">
+            <div class="w-12 h-12 sm:w-16 sm:h-16 flex items-center justify-center shrink-0 bg-transparent">
+              <img
+                src="logo.png"
+                alt="Devas Pharmaceuticals Logo"
+                class="w-full h-full object-contain bg-transparent"
+                onerror="this.style.display='none'; document.getElementById('header-logo-svg').classList.remove('hidden');"
+              />
+              <!-- Transparent Vector Fallback (auto-shows if logo.png is not in the folder yet) -->
+              <svg id="header-logo-svg" class="hidden w-full h-full bg-transparent" viewBox="0 0 100 100" fill="none">
+                <defs>
+                  <linearGradient id="devasGold" x1="15" y1="10" x2="85" y2="90" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#fef08a" />
+                    <stop offset="35%" stop-color="#fbbf24" />
+                    <stop offset="70%" stop-color="#d97706" />
+                    <stop offset="100%" stop-color="#fef08a" />
+                  </linearGradient>
+                  <linearGradient id="devasRed" x1="20" y1="15" x2="80" y2="85" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ef4444" />
+                    <stop offset="50%" stop-color="#c8102e" />
+                    <stop offset="100%" stop-color="#7f1d1d" />
+                  </linearGradient>
+                </defs>
+                <circle cx="50" cy="13.5" r="4.4" fill="url(#devasGold)" stroke="#92400e" stroke-width="0.9" />
+                <rect x="48.1" y="17" width="3.8" height="71" rx="1.9" fill="url(#devasRed)" stroke="url(#devasGold)" stroke-width="1.3" />
+                <path d="M48 24 C37 13 22 14 13 22 C19 23.5 23 25.5 19 27.5 C25 27.5 29 28.5 25 30.5 C32 30.5 40 29 48 27.5 Z" fill="url(#devasRed)" stroke="url(#devasGold)" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M52 24 C63 13 78 14 87 22 C81 23.5 77 25.5 81 27.5 C75 27.5 71 28.5 75 30.5 C68 30.5 60 29 52 27.5 Z" fill="url(#devasRed)" stroke="url(#devasGold)" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M46 31 C38 31 37 39 46 43 C56 47 57 57 46 62 C38 66 39 74 47 78 C53 81 52 86 48 88" stroke="url(#devasGold)" stroke-width="5" stroke-linecap="round" />
+                <path d="M54 31 C62 31 63 39 54 43 C44 47 43 57 54 62 C62 66 61 74 53 78 C47 81 48 86 52 88" stroke="url(#devasGold)" stroke-width="5" stroke-linecap="round" />
+                <path d="M46 31 C38 31 37 39 46 43 C56 47 57 57 46 62 C38 66 39 74 47 78 C53 81 52 86 48 88" stroke="url(#devasRed)" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M54 31 C62 31 63 39 54 43 C44 47 43 57 54 62 C62 66 61 74 53 78 C47 81 48 86 52 88" stroke="url(#devasRed)" stroke-width="2.6" stroke-linecap="round" />
+                <circle cx="45.5" cy="31" r="2.2" fill="url(#devasRed)" stroke="url(#devasGold)" stroke-width="0.9" />
+                <circle cx="54.5" cy="31" r="2.2" fill="url(#devasRed)" stroke="url(#devasGold)" stroke-width="0.9" />
+                <g transform="rotate(-22 50 58)">
+                  <rect x="16" y="54.5" width="68" height="6.8" rx="3" fill="url(#devasGold)" stroke="#92400e" stroke-width="1" />
+                  <rect x="23" y="54.5" width="5.5" height="6.8" fill="#c8102e" />
+                  <rect x="65" y="54.5" width="6.5" height="6.8" fill="#c8102e" />
+                  <circle cx="36" cy="57.9" r="1.4" fill="#111827" />
+                  <circle cx="43" cy="57.9" r="1.4" fill="#111827" />
+                  <circle cx="50" cy="57.9" r="1.4" fill="#111827" />
+                  <circle cx="57" cy="57.9" r="1.4" fill="#111827" />
+                  <path d="M58 61.5 C63 67 72 68 78 62.5" stroke="url(#devasGold)" stroke-width="2.1" stroke-linecap="round" />
+                </g>
+                <line x1="21" y1="69" x2="21" y2="75" stroke="url(#devasGold)" stroke-width="1.6" />
+                <circle cx="21" cy="76" r="1.8" fill="url(#devasGold)" stroke="#92400e" stroke-width="0.6" />
+                <path d="M21 77.5 L17 86.5 L25 86.5 Z" fill="url(#devasRed)" stroke="url(#devasGold)" stroke-width="0.9" />
+              </svg>
+            </div>
+
+            <!-- Brand Name & Info Always Beside Logo -->
+            <div class="leading-tight truncate">
+              <span class="font-serifbrand font-black text-xl sm:text-2xl tracking-wider devas-wordmark block">DEVAS</span>
+              <span class="block text-[9px] sm:text-[10.5px] font-bold uppercase tracking-[0.14em] text-amber-600 truncate">PHARMACEUTICALS PVT. LTD.</span>
+              <span class="block text-[9px] sm:text-[10.5px] font-semibold tracking-wide text-slate-700 truncate">— Quality | Excellence | Trust —</span>
+            </div>
+          </a>
+
+          <!-- Animated Gradient Navigation Links -->
+          <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-[13px] xl:text-sm font-medium text-slate-700">
+            <a href="#vision-mission" class="nav-link whitespace-nowrap">Vision &amp; Mission</a>
+            <a href="#media-hub" class="nav-link whitespace-nowrap">Labs &amp; Media</a>
+            <a href="#therapies" class="nav-link whitespace-nowrap">Offerings</a>
+            <a href="#pipeline" class="nav-link whitespace-nowrap">Quality Standards</a>
+            <a href="#about-us" class="nav-link whitespace-nowrap">About Us</a>
+            <a href="#footprint" class="nav-link whitespace-nowrap">Location Map</a>
+          </nav>
+
+          <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+            <button onclick="openSearchModal()" class="p-2 rounded-xl text-slate-600 hover:text-crimson-600 hover:bg-white/80 transition-all hover:scale-105" aria-label="Search">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </button>
+            <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-crimson-600 via-rose-500 to-amber-500 animated-gradient-border text-white text-sm font-semibold shadow-md shadow-crimson-600/25 transition-all hover:-translate-y-0.5 hover:shadow-lg group">
+              <span>Contact Us</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-white/80 transition" aria-label="Menu">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Gradient Mobile Dropdown -->
+      <div id="mobileMenu" class="hidden lg:hidden mt-2 p-[1.5px] rounded-2xl bg-gradient-to-r from-rose-300/75 via-amber-300/80 to-sky-300/75 animated-gradient-border card-shadow">
+        <div class="rounded-[15px] menu-gradient-bg p-4 space-y-1.5 text-sm font-medium text-slate-700">
+          <a href="#vision-mission" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50 hover:text-crimson-600 transition-all">Vision &amp; Mission</a>
+          <a href="#media-hub" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50 hover:text-crimson-600 transition-all">Labs &amp; Media</a>
+          <a href="#therapies" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50 hover:text-crimson-600 transition-all">Offerings</a>
+          <a href="#pipeline" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50 hover:text-crimson-600 transition-all">Quality Standards</a>
+          <a href="#about-us" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50 hover:text-crimson-600 transition-all">About Us</a>
+          <a href="#footprint" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50 hover:text-crimson-600 transition-all">Location Map</a>
+          <a href="#contact" onclick="toggleMobileMenu()" class="sm:hidden block px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-crimson-600 via-rose-500 to-amber-500 text-white text-center font-semibold mt-2 shadow-md">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION WITH VIDEO BACKGROUND CAROUSEL ==================== -->
+  <section class="relative min-h-screen flex items-center pt-32 sm:pt-36 pb-16 sm:pb-20 overflow-hidden bg-slate-100">
+
+    <!-- VIDEO BACKGROUND CAROUSEL CONTAINER -->
+    <div id="hero-video-carousel" class="absolute inset-0 z-0 overflow-hidden">
+
+      <!-- SLIDE 1 -->
+      <div class="hero-slide active" data-slide="0">
+        <img
+          src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1800&q=80"
+          alt="Pharmaceutical Research & Quality"
+          class="w-full h-full object-cover ken-burns"
+        />
+        <video
+          class="hero-bg-video absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+          autoplay muted loop playsinline
+          oncanplay="this.classList.remove('opacity-0')"
+        >
+          <source src="https://assets.mixkit.co/videos/3968/3968-1080.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="hero-slide" data-slide="1">
+        <img
+          src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1800&q=80"
+          alt="Medical Laboratory Preparation"
+          class="w-full h-full object-cover ken-burns"
+        />
+        <video
+          class="hero-bg-video absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+          autoplay muted loop playsinline
+          oncanplay="this.classList.remove('opacity-0')"
+        >
+          <source src="https://assets.mixkit.co/videos/4767/4767-1080.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="hero-slide" data-slide="2">
+        <img
+          src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1800&q=80"
+          alt="Healthcare Precision"
+          class="w-full h-full object-cover ken-burns"
+        />
+        <video
+          class="hero-bg-video absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+          autoplay muted loop playsinline
+          oncanplay="this.classList.remove('opacity-0')"
+        >
+          <source src="https://assets.mixkit.co/videos/4773/4773-1080.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <canvas id="hero-ambient-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-10"></canvas>
+    </div>
+
+    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/30 pointer-events-none z-10"></div>
+    <div class="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-white via-white/60 to-transparent pointer-events-none z-10"></div>
+
+    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+        <div class="lg:col-span-7 space-y-5 sm:space-y-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-crimson-50 text-[11px] sm:text-xs font-semibold text-crimson-700 border border-crimson-200 shadow-sm scroll-anim reveal-up in-view max-w-full">
+            <span class="w-2 h-2 rounded-full bg-crimson-600 animate-ping shrink-0"></span>
+            <span class="truncate">Quality | Excellence | Trust • West Bengal, India</span>
+          </div>
+
+          <h1 class="font-display text-[2.15rem] sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08] text-slate-900 scroll-anim reveal-up delay-75 in-view break-words">
+            Devas <br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-crimson-600 via-crimson-500 to-sky-600">
+              Pharmaceuticals
+            </span>
+            <br />Private Limited.
+          </h1>
+
+          <p class="text-sm sm:text-base md:text-lg text-slate-700 max-w-xl leading-relaxed scroll-anim reveal-up delay-150 in-view">
+            Dedicated to delivering trusted pharmaceutical formulations, medical &amp; orthopaedic goods, and essential wellness solutions from our registered headquarters in North 24 Parganas, West Bengal.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4 scroll-anim reveal-up delay-225 in-view">
+            <a href="#therapies" class="w-full sm:w-auto justify-center px-5 sm:px-6 py-3.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm sm:text-base font-semibold shadow-lg shadow-crimson-600/25 transition-all hover:-translate-y-0.5 flex items-center gap-2">
+              <span>Explore Our Offerings</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <button onclick="openVideoModal()" class="w-full sm:w-auto justify-center px-5 sm:px-6 py-3.5 rounded-xl glass-light hover:bg-white text-slate-800 text-sm sm:text-base font-semibold card-shadow transition-all hover:-translate-y-0.5 flex items-center gap-2.5 group">
+              <span class="w-7 h-7 rounded-full bg-crimson-100 text-crimson-600 flex items-center justify-center group-hover:bg-crimson-600 group-hover:text-white transition">
+                <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span>Watch Healthcare Film</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Interactive Video Carousel Controller HUD -->
+        <div class="lg:col-span-5 flex flex-col items-stretch lg:items-end justify-end scroll-anim reveal-right delay-150 in-view">
+          <div class="glass-light rounded-2xl p-4 sm:p-5 w-full max-w-md lg:max-w-sm mx-auto lg:mx-0 card-shadow animate-float anim-card">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-crimson-600 animate-pulse"></span>
+                Video Reel <span id="slide-counter" class="text-slate-900 ml-1">01 / 03</span>
+              </span>
+
+              <div class="flex items-center gap-1.5">
+                <button onclick="prevHeroSlide()" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition" aria-label="Previous Slide">
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                  </svg>
+                </button>
+                <button id="carousel-play-btn" onclick="toggleCarouselPlay()" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition" aria-label="Pause or Play">
+                  <svg id="icon-pause" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                  <svg id="icon-play" class="w-3.5 h-3.5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <button onclick="nextHeroSlide()" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition" aria-label="Next Slide">
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <h3 id="slide-title" class="font-display font-bold text-base sm:text-lg text-slate-900">Pharmaceuticals &amp; Formulations</h3>
+              <p id="slide-desc" class="text-xs text-slate-600 mt-1">Delivering authentic, quality-assured medicines and clinical healthcare solutions.</p>
+            </div>
+
+            <div class="w-full h-1 bg-slate-200 rounded-full overflow-hidden mb-4">
+              <div id="slide-progress-bar" class="h-full bg-crimson-600 rounded-full" style="width: 0%;"></div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2">
+              <button onclick="goToHeroSlide(0)" class="hero-tab-btn active px-2 py-2 rounded-lg text-[11px] sm:text-xs font-semibold bg-crimson-600 text-white transition shadow-sm">
+                Pharma
+              </button>
+              <button onclick="goToHeroSlide(1)" class="hero-tab-btn px-2 py-2 rounded-lg text-[11px] sm:text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+                Medical
+              </button>
+              <button onclick="goToHeroSlide(2)" class="hero-tab-btn px-2 py-2 rounded-lg text-[11px] sm:text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+                Orthopaedic
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Key Highlights -->
+      <div class="mt-12 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="scroll-anim reveal-3d glass-light rounded-2xl p-4 sm:p-5 card-shadow anim-card group border-b-2 border-b-transparent hover:border-b-slate-900">
+          <div class="flex items-center justify-between gap-2">
+            <div class="font-display text-lg sm:text-2xl xl:text-3xl font-bold text-slate-900 whitespace-nowrap">11 Nov <span class="counter" data-target="2026">0</span></div>
+            <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-slate-300 group-hover:bg-slate-900 transition shrink-0"></span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-1 font-medium">Year Established • West Bengal</div>
+        </div>
+        <div class="scroll-anim reveal-3d delay-75 glass-light rounded-2xl p-4 sm:p-5 card-shadow anim-card group border-b-2 border-b-transparent hover:border-b-crimson-600">
+          <div class="flex items-center justify-between gap-2">
+            <div class="font-display text-lg sm:text-2xl xl:text-3xl font-bold text-crimson-600"><span class="counter" data-target="100">0</span>%</div>
+            <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-crimson-200 group-hover:bg-crimson-600 transition shrink-0"></span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-1 font-medium">Authentic &amp; Batch-Verified Care</div>
+        </div>
+        <div class="scroll-anim reveal-3d delay-150 glass-light rounded-2xl p-4 sm:p-5 card-shadow anim-card group border-b-2 border-b-transparent hover:border-b-sky-600">
+          <div class="flex items-center justify-between gap-2">
+            <div class="font-display text-lg sm:text-2xl xl:text-3xl font-bold text-sky-600">0<span class="counter" data-target="4">0</span></div>
+            <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-sky-200 group-hover:bg-sky-600 transition shrink-0"></span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-1 font-medium">Core Healthcare Verticals</div>
+        </div>
+        <div class="scroll-anim reveal-3d delay-225 glass-light rounded-2xl p-4 sm:p-5 card-shadow anim-card group border-b-2 border-b-transparent hover:border-b-emerald-600">
+          <div class="flex items-center justify-between gap-2">
+            <div class="font-display text-lg sm:text-2xl xl:text-3xl font-bold text-emerald-600"><span class="counter" data-target="700101">0</span></div>
+            <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-emerald-200 group-hover:bg-emerald-600 transition shrink-0"></span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-1 font-medium">Prafulla Kanan, Kolkata HQ</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MARQUEE TICKER ==================== -->
+  <div class="border-y border-slate-200 bg-slate-50 py-3.5 overflow-hidden">
+    <div class="animate-marquee flex items-center gap-12 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson-600"></span> Devas Pharmaceuticals Pvt. Ltd.</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-600"></span> Quality | Excellence | Trust</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Medical &amp; Orthopaedic Goods</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> Pharmaceuticals &amp; Personal Care</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson-600"></span> North 24 Parganas • West Bengal</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson-600"></span> Devas Pharmaceuticals Pvt. Ltd.</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-600"></span> Quality | Excellence | Trust</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Medical &amp; Orthopaedic Goods</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> Pharmaceuticals &amp; Personal Care</span>
+      <span class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-crimson-600"></span> North 24 Parganas • West Bengal</span>
+    </div>
+  </div>
+
+  <!-- ==================== COLOURFUL & HIGHLY ANIMATED VISION, MISSION & CORE VALUES ==================== -->
+  <section id="vision-mission" class="scroll-mt-24 py-16 sm:py-24 relative overflow-hidden bg-gradient-to-br from-rose-50 via-sky-50/90 to-emerald-50/90">
+
+    <div class="aurora-blob-1 pointer-events-none absolute -top-24 -left-24 w-80 sm:w-[460px] h-80 sm:h-[460px] rounded-full bg-gradient-to-br from-rose-300/45 via-pink-200/40 to-amber-200/35 blur-3xl"></div>
+    <div class="aurora-blob-2 pointer-events-none absolute top-1/3 -right-24 w-80 sm:w-[500px] h-80 sm:h-[500px] rounded-full bg-gradient-to-br from-sky-300/45 via-indigo-200/35 to-cyan-200/40 blur-3xl"></div>
+    <div class="aurora-blob-3 pointer-events-none absolute -bottom-24 left-1/3 w-72 sm:w-[420px] h-72 sm:h-[420px] rounded-full bg-gradient-to-br from-emerald-300/40 via-teal-200/35 to-sky-200/35 blur-3xl"></div>
+
+    <canvas id="vision-bg-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <div data-parallax="0.06" class="hidden sm:block absolute -top-28 -right-28 w-96 h-96 rounded-full border-2 border-dashed border-rose-300/45 pointer-events-none z-0"></div>
+    <div data-parallax="-0.06" class="hidden sm:block absolute -bottom-28 -left-28 w-96 h-96 rounded-full border-2 border-dashed border-sky-300/45 pointer-events-none z-0"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 scroll-anim reveal-up">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 backdrop-blur-md border border-rose-200 shadow-sm text-xs font-bold uppercase tracking-[0.2em] text-transparent bg-clip-text bg-gradient-to-r from-crimson-600 via-purple-600 to-sky-600">
+          <span class="w-2 h-2 rounded-full bg-gradient-to-r from-crimson-500 to-sky-500 animate-ping"></span>
+          Purpose &amp; Direction
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mt-4 text-slate-900">
+          Guided by Purpose. <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-crimson-600 via-violet-600 to-sky-600 animated-gradient-text">
+            Committed to Patient Care.
+          </span>
+        </h2>
+        <p class="text-slate-700 mt-4 text-sm sm:text-base leading-relaxed">
+          At Devas Pharmaceuticals Private Limited, our Vision and Mission guide every medicine, medical device, and orthopaedic solution we deliver across communities.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8 mb-8 sm:mb-10">
+
+        <!-- VISION CARD -->
+        <div class="scroll-anim reveal-left tilt-wrapper">
+          <div class="p-[2px] rounded-[26px] bg-gradient-to-br from-rose-400 via-crimson-500 to-amber-400 animated-gradient-border shadow-xl shadow-rose-500/15 h-full">
+            <div class="tilt-card anim-card rounded-[24px] bg-gradient-to-br from-white via-rose-50/60 to-amber-50/50 p-6 sm:p-10 h-full group flex flex-col justify-between">
+              <div>
+                <div class="flex items-start justify-between mb-6 sm:mb-8 tilt-depth-2">
+                  <div class="relative w-14 h-14 sm:w-16 sm:h-16 flex items-center justify-center">
+                    <span class="absolute inset-0 rounded-2xl bg-rose-400/25 animate-pulse-ring"></span>
+                    <span class="absolute -inset-1.5 rounded-2xl border-2 border-dashed border-rose-400/70 animate-spin-slow"></span>
+                    <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-rose-500 via-crimson-600 to-amber-500 text-white flex items-center justify-center shadow-lg shadow-rose-600/30 group-hover:scale-110 transition-transform">
+                      <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                      </svg>
+                    </div>
+                  </div>
+                  <span class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-rose-500 to-amber-500 text-white text-xs font-bold uppercase tracking-wider shadow-sm">
+                    Our Vision
+                  </span>
+                </div>
+
+                <div class="tilt-depth-1 space-y-3 sm:space-y-4">
+                  <h3 class="font-display text-xl sm:text-3xl font-bold text-slate-900 leading-snug">
+                    To emerge as a <span class="text-transparent bg-clip-text bg-gradient-to-r from-crimson-600 to-amber-600 animated-gradient-text">trusted healthcare partner</span> for authentic pharmaceuticals and medical care.
+                  </h3>
+                  <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Starting from West Bengal, we envision building a dependable ecosystem where quality medicines, orthopaedic aids, and personal healthcare essentials are within easy reach of every household.
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-6 sm:mt-8 pt-5 border-t border-rose-200/70 space-y-3">
+                <div class="flex items-center justify-between gap-2 text-xs font-semibold text-crimson-700">
+                  <span class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-crimson-600 animate-ping shrink-0"></span>
+                    Established Nov 2026 • Kolkata, West Bengal
+                  </span>
+                  <span class="text-amber-600 font-bold">2030 Horizon →</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-rose-100 overflow-hidden">
+                  <div class="h-full w-1/2 rounded-full bg-gradient-to-r from-rose-500 via-crimson-500 to-amber-400 energy-bar-sweep"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MISSION CARD -->
+        <div class="scroll-anim reveal-right delay-150 tilt-wrapper">
+          <div class="p-[2px] rounded-[26px] bg-gradient-to-br from-sky-400 via-indigo-500 to-teal-400 animated-gradient-border shadow-xl shadow-sky-500/15 h-full">
+            <div class="tilt-card anim-card rounded-[24px] bg-gradient-to-br from-white via-sky-50/60 to-teal-50/50 p-6 sm:p-10 h-full group flex flex-col justify-between">
+              <div>
+                <div class="flex items-start justify-between mb-6 sm:mb-8 tilt-depth-2">
+                  <div class="relative w-14 h-14 sm:w-16 sm:h-16 flex items-center justify-center">
+                    <span class="absolute inset-0 rounded-2xl bg-sky-400/25 animate-pulse-ring"></span>
+                    <span class="absolute -inset-1.5 rounded-2xl border-2 border-dashed border-sky-400/70 animate-spin-slow"></span>
+                    <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-sky-500 via-indigo-600 to-teal-500 text-white flex items-center justify-center shadow-lg shadow-sky-600/30 group-hover:scale-110 transition-transform">
+                      <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      </svg>
+                    </div>
+                  </div>
+                  <span class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-sky-500 to-teal-500 text-white text-xs font-bold uppercase tracking-wider shadow-sm">
+                    Our Mission
+                  </span>
+                </div>
+
+                <div class="tilt-depth-1 space-y-3 sm:space-y-4">
+                  <h3 class="font-display text-xl sm:text-3xl font-bold text-slate-900 leading-snug">
+                    To enrich everyday health with <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-teal-600 animated-gradient-text">certified pharmaceuticals</span>, medical goods, and compassionate service.
+                  </h3>
+                  <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Through strict quality verification, proper temperature-controlled handling, and transparent compliance, we ensure patients and clinics receive reliable medicines and orthopaedic products.
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-6 sm:mt-8 pt-5 border-t border-sky-200/70 space-y-3">
+                <div class="flex items-center justify-between gap-2 text-xs font-semibold text-sky-700">
+                  <span class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-sky-600 animate-pulse shrink-0"></span>
+                    Authentic Sourcing &amp; Patient-First Care
+                  </span>
+                  <span class="text-teal-600 font-bold">Every Day →</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-sky-100 overflow-hidden">
+                  <div class="h-full w-1/2 rounded-full bg-gradient-to-r from-sky-500 via-indigo-500 to-teal-400 energy-bar-sweep" style="animation-delay: 0.9s;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 3 Colourful Animated Core Values Cards -->
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5 sm:gap-6">
+        <div class="scroll-anim reveal-3d anim-card rounded-2xl bg-gradient-to-br from-rose-50/90 via-white to-amber-50/80 border border-rose-200/80 p-6 card-shadow group flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-rose-500 to-amber-500 text-white flex items-center justify-center shadow-md shadow-rose-500/25 group-hover:scale-110 group-hover:rotate-6 transition-all">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-rose-600 bg-rose-100 px-2.5 py-1 rounded-full">01</span>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900">Value 01 — Quality</h4>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              100% genuine, batch-verified pharmaceuticals and medical supplies sourced strictly from approved manufacturers.
+            </p>
+          </div>
+          <div class="mt-5 h-1 w-full rounded-full bg-rose-100 overflow-hidden">
+            <div class="h-full w-3/4 bg-gradient-to-r from-rose-500 to-amber-400 rounded-full group-hover:w-full transition-all duration-500"></div>
+          </div>
+        </div>
+
+        <div class="scroll-anim reveal-3d delay-150 anim-card rounded-2xl bg-gradient-to-br from-sky-50/90 via-white to-indigo-50/80 border border-sky-200/80 p-6 card-shadow group flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-500 text-white flex items-center justify-center shadow-md shadow-sky-500/25 group-hover:scale-110 group-hover:-rotate-6 transition-all">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-sky-600 bg-sky-100 px-2.5 py-1 rounded-full">02</span>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900">Value 02 — Excellence</h4>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Supporting patients, clinicians, and caregivers across Kolkata and West Bengal with dependable healthcare access.
+            </p>
+          </div>
+          <div class="mt-5 h-1 w-full rounded-full bg-sky-100 overflow-hidden">
+            <div class="h-full w-3/4 bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full group-hover:w-full transition-all duration-500"></div>
+          </div>
+        </div>
+
+        <div class="scroll-anim reveal-3d delay-300 anim-card rounded-2xl bg-gradient-to-br from-emerald-50/90 via-white to-teal-50/80 border border-emerald-200/80 p-6 card-shadow group flex flex-col justify-between sm:col-span-2 md:col-span-1">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white flex items-center justify-center shadow-md shadow-emerald-500/25 group-hover:scale-110 group-hover:rotate-6 transition-all">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                </svg>
+              </div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 bg-emerald-100 px-2.5 py-1 rounded-full">03</span>
+            </div>
+            <h4 class="font-display font-bold text-lg text-slate-900">Value 03 — Trust</h4>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Committed to transparent operations, ethical pharmacy practices, and strict regulatory compliance.
+            </p>
+          </div>
+          <div class="mt-5 h-1 w-full rounded-full bg-emerald-100 overflow-hidden">
+            <div class="h-full w-3/4 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full group-hover:w-full transition-all duration-500"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== LABS, IMAGES & VIDEO SHOWCASE SECTION ==================== -->
+  <section id="media-hub" class="scroll-mt-24 py-16 sm:py-24 bg-slate-50 border-t border-slate-200/70 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-10 sm:mb-14 scroll-anim reveal-up">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Healthcare Standards</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-2">
+            Innovation in Motion
+          </h2>
+        </div>
+        <p class="text-slate-600 max-w-md text-sm leading-relaxed">
+          Explore pharmaceutical quality assurance, clinical testing workflows, and our corporate healthcare showcase reel.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-5 sm:gap-6 mb-5 sm:mb-6">
+        <div class="lg:col-span-7 scroll-anim reveal-zoom">
+          <div onclick="openVideoModal()" class="anim-card media-zoom relative rounded-3xl overflow-hidden border border-slate-200 card-shadow h-[300px] sm:h-[380px] lg:h-[440px] cursor-pointer group bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1400&q=80"
+              alt="Pharmaceutical Research Laboratory Video"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/30 to-transparent"></div>
+
+            <div class="absolute top-4 sm:top-5 left-4 sm:left-5 right-4 sm:right-5 flex items-center justify-between gap-2">
+              <span class="px-3 py-1.5 rounded-full glass-light text-[11px] sm:text-xs font-bold text-slate-900 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-crimson-600 animate-ping"></span>
+                CORPORATE FILM • HD
+              </span>
+              <span class="hidden sm:inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-xs font-medium">
+                Pharmaceutical Care
+              </span>
+            </div>
+
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="relative flex items-center justify-center">
+                <span class="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white/40 animate-pulse-ring"></span>
+                <span class="absolute w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-crimson-500/40 animate-pulse-ring" style="animation-delay: 0.7s;"></span>
+                <div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white text-crimson-600 flex items-center justify-center shadow-2xl group-hover:scale-110 group-hover:bg-crimson-600 group-hover:text-white transition-all duration-300">
+                  <svg class="w-6 h-6 sm:w-7 sm:h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute bottom-5 sm:bottom-6 left-5 sm:left-6 right-5 sm:right-6 text-white">
+              <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-sky-300">Healthcare Showcase</span>
+              <h3 class="font-display text-xl sm:text-3xl font-bold mt-1">Modern Pharmaceutical &amp; Clinical Care Standards</h3>
+              <p class="text-xs text-slate-200 mt-1 line-clamp-2">Click to watch our showcase film featuring scientific sample analysis and quality verification.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-5 sm:gap-6">
+          <div class="scroll-anim reveal-right delay-75 anim-card media-zoom relative rounded-3xl overflow-hidden border border-slate-200 card-shadow h-[200px] sm:h-[208px] group bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1000&q=80"
+              alt="Pharmaceutical Formulations"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/40 to-transparent"></div>
+            <div class="absolute top-4 right-4 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-bold text-slate-800">FORMULATIONS</div>
+            <div class="absolute bottom-5 left-5 sm:left-6 right-5 sm:right-6 text-white">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-300">Authentic Medicines</span>
+              <h4 class="font-display text-lg sm:text-xl font-bold mt-0.5">Prescription &amp; OTC Care</h4>
+              <p class="text-xs text-slate-200 mt-0.5">Batch-verified medicines for clinics &amp; households.</p>
+            </div>
+          </div>
+
+          <div class="scroll-anim reveal-right delay-225 anim-card media-zoom relative rounded-3xl overflow-hidden border border-slate-200 card-shadow h-[200px] sm:h-[208px] group bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1000&q=80"
+              alt="Medical & Orthopaedic Supplies"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/40 to-transparent"></div>
+            <div class="absolute top-4 right-4 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-bold text-slate-800">MEDICAL GOODS</div>
+            <div class="absolute bottom-5 left-5 sm:left-6 right-5 sm:right-6 text-white">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">Clinical Equipment</span>
+              <h4 class="font-display text-lg sm:text-xl font-bold mt-0.5">Medical &amp; Orthopaedic Range</h4>
+              <p class="text-xs text-slate-200 mt-0.5">Diagnostic essentials, surgicals &amp; orthopaedic supports.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-5 sm:gap-6">
+        <div class="scroll-anim reveal-left anim-card media-zoom relative rounded-3xl overflow-hidden border border-slate-200 card-shadow h-56 sm:h-64 group bg-white">
+          <img
+            src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1000&q=80"
+            alt="Cold Chain & Storage Quality"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent"></div>
+          <div class="absolute top-4 right-4 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-bold text-slate-800">QUALITY ASSURANCE</div>
+          <div class="absolute bottom-5 left-5 sm:left-6 right-5 sm:right-6 text-white flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Cold-Chain &amp; Handling</span>
+              <h4 class="font-display text-lg sm:text-xl font-bold mt-0.5">Temperature-Controlled Inventory</h4>
+            </div>
+            <span class="text-xs font-semibold bg-white/20 backdrop-blur px-3 py-1 rounded-full shrink-0">100% Verified →</span>
+          </div>
+        </div>
+
+        <div onclick="openVideoModal()" class="scroll-anim reveal-right delay-150 anim-card media-zoom relative rounded-3xl overflow-hidden border border-slate-200 card-shadow h-56 sm:h-64 group cursor-pointer bg-white">
+          <img
+            src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=1000&q=80"
+            alt="Personal & Therapeutic Care"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent"></div>
+          <div class="absolute top-4 right-4 px-2.5 py-1 rounded-full bg-crimson-600 text-[10px] font-bold text-white flex items-center gap-1.5">
+            <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            WATCH VIDEO
+          </div>
+          <div class="absolute bottom-5 left-5 sm:left-6 right-5 sm:right-6 text-white flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Personal Care</span>
+              <h4 class="font-display text-lg sm:text-xl font-bold mt-0.5">Dermatology, Hygiene &amp; Toiletries</h4>
+            </div>
+            <span class="text-xs font-semibold bg-white text-slate-900 px-3 py-1 rounded-full group-hover:bg-crimson-600 group-hover:text-white transition shrink-0">Play Reel</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 3D FLIPPING OFFERING PILLARS WITH ANIMATED IMAGE BACKGROUNDS ==================== -->
+  <section id="therapies" class="scroll-mt-24 py-16 sm:py-24 bg-white border-t border-slate-200/70 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 scroll-anim reveal-up">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-crimson-600">Core Healthcare Verticals</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-3">
+          Focused Care Across Essential Medical Needs
+        </h2>
+        <p class="text-slate-600 mt-4 text-sm sm:text-base">
+          Hover or tap any card to flip in 3D and explore our product verticals over animated clinical backdrops.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+
+        <!-- FLIP CARD 1: PHARMACEUTICALS -->
+        <div class="scroll-anim reveal-3d flip-card" onclick="toggleFlip(this)">
+          <div class="flip-inner">
+            <div class="flip-front border border-sky-200/80 card-shadow bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80"
+                alt="Pharmaceuticals Background"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-b from-white/92 via-white/85 to-sky-50/90 backdrop-blur-[1px]"></div>
+
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between">
+                <div>
+                  <div class="relative w-12 h-12 rounded-2xl bg-sky-100/90 border border-sky-300 flex items-center justify-center text-sky-600 mb-5 animate-breathe shadow-sm">
+                    <span class="absolute inset-0 rounded-2xl bg-sky-400/25 animate-pulse-ring"></span>
+                    <svg class="w-6 h-6 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                    </svg>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-sky-600">Trusted Formulations</span>
+                  <h3 class="font-display text-2xl font-bold text-slate-900 mt-1 mb-3">Pharmaceuticals</h3>
+                  <p class="text-sm text-slate-700 leading-relaxed">
+                    Prescription medicines, respiratory care, acute antibiotics, and daily OTC formulations stored under strict norms.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-sky-200/70 flex items-center justify-between text-xs">
+                  <span class="text-slate-600 font-medium">Batch Traceable</span>
+                  <span class="text-sky-700 font-bold">Flip Details ↻</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-back border border-sky-400 shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80"
+                alt="Pharmaceuticals Back"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-br from-sky-700/92 via-indigo-800/90 to-slate-900/95"></div>
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between text-white">
+                <div>
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-full bg-white/15 text-[10px] font-bold uppercase tracking-wider">Pharmaceuticals</span>
+                    <span class="text-xs text-sky-200">↺ Tap to flip</span>
+                  </div>
+                  <h4 class="font-display text-xl font-bold mb-3">Key Formulations</h4>
+                  <ul class="space-y-2 text-xs sm:text-sm text-sky-100">
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-300"></span> Prescription &amp; Specialty Care</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-300"></span> Respiratory &amp; Inhaler Range</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-300"></span> Cold-Chain Temperature Control</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-300"></span> 100% Genuine Batch Verification</li>
+                  </ul>
+                </div>
+                <a href="#contact" onclick="event.stopPropagation()" class="w-full py-2.5 rounded-xl bg-white text-sky-800 font-bold text-xs text-center shadow-lg hover:bg-sky-50 transition">
+                  Inquire Now →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FLIP CARD 2: ORTHOPAEDIC GOODS -->
+        <div class="scroll-anim reveal-3d delay-75 flip-card" onclick="toggleFlip(this)">
+          <div class="flip-inner">
+            <div class="flip-front border border-crimson-200/80 card-shadow bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=80"
+                alt="Orthopaedic Goods Background"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-b from-white/92 via-white/85 to-rose-50/90 backdrop-blur-[1px]"></div>
+
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between">
+                <div>
+                  <div class="w-12 h-12 rounded-2xl bg-crimson-100/90 border border-crimson-300 flex items-center justify-center text-crimson-600 mb-5 shadow-sm">
+                    <svg class="w-6 h-6 animate-spin-slow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+                    </svg>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-crimson-600">Mobility &amp; Recovery</span>
+                  <h3 class="font-display text-2xl font-bold text-slate-900 mt-1 mb-3">Orthopaedic Goods</h3>
+                  <p class="text-sm text-slate-700 leading-relaxed">
+                    Specialized orthopaedic supports, braces, surgical consumables, rehabilitation aids, and home diagnostic devices.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-rose-200/70 flex items-center justify-between text-xs">
+                  <span class="text-slate-600 font-medium">Clinical Grade</span>
+                  <span class="text-crimson-600 font-bold">Flip Details ↻</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-back border border-crimson-400 shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=80"
+                alt="Orthopaedic Goods Back"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-br from-crimson-700/92 via-rose-800/90 to-slate-900/95"></div>
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between text-white">
+                <div>
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-full bg-white/15 text-[10px] font-bold uppercase tracking-wider">Medical &amp; Ortho</span>
+                    <span class="text-xs text-rose-200">↺ Tap to flip</span>
+                  </div>
+                  <h4 class="font-display text-xl font-bold mb-3">Clinical &amp; Rehab Aids</h4>
+                  <ul class="space-y-2 text-xs sm:text-sm text-rose-100">
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-300"></span> Knee, Spine &amp; Joint Braces</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-300"></span> Surgical &amp; Dressing Supplies</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-300"></span> Mobility &amp; Fracture Care</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-300"></span> Home Diagnostic Monitors</li>
+                  </ul>
+                </div>
+                <a href="#contact" onclick="event.stopPropagation()" class="w-full py-2.5 rounded-xl bg-white text-crimson-700 font-bold text-xs text-center shadow-lg hover:bg-rose-50 transition">
+                  Inquire Now →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FLIP CARD 3: PERSONAL & DERM CARE -->
+        <div class="scroll-anim reveal-3d delay-150 flip-card" onclick="toggleFlip(this)">
+          <div class="flip-inner">
+            <div class="flip-front border border-purple-200/80 card-shadow bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=900&q=80"
+                alt="Personal and Derm Care Background"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-b from-white/92 via-white/85 to-purple-50/90 backdrop-blur-[1px]"></div>
+
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between">
+                <div>
+                  <div class="relative w-12 h-12 rounded-2xl bg-purple-100/90 border border-purple-300 flex items-center justify-center text-purple-600 mb-5 shadow-sm">
+                    <svg class="w-7 h-7 animate-spin-slow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+                      <circle cx="12" cy="12" r="8" stroke-dasharray="4 3" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-purple-600">Skin &amp; Hygiene</span>
+                  <h3 class="font-display text-2xl font-bold text-slate-900 mt-1 mb-3">Personal &amp; Derm Care</h3>
+                  <p class="text-sm text-slate-700 leading-relaxed">
+                    Medicated skin care, therapeutic toiletries, antimicrobial hygiene essentials, and everyday wellness products.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-purple-200/70 flex items-center justify-between text-xs">
+                  <span class="text-slate-600 font-medium">Dermatologically Tested</span>
+                  <span class="text-purple-600 font-bold">Flip Details ↻</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-back border border-purple-400 shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=900&q=80"
+                alt="Personal and Derm Care Back"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-br from-purple-700/92 via-fuchsia-800/90 to-slate-900/95"></div>
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between text-white">
+                <div>
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-full bg-white/15 text-[10px] font-bold uppercase tracking-wider">Skin &amp; Hygiene</span>
+                    <span class="text-xs text-purple-200">↺ Tap to flip</span>
+                  </div>
+                  <h4 class="font-display text-xl font-bold mb-3">Therapeutic Care</h4>
+                  <ul class="space-y-2 text-xs sm:text-sm text-purple-100">
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span> Medicated Skin Formulations</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span> Therapeutic Toiletries</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span> Antimicrobial Wound Hygiene</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span> Daily Preventive Wellness</li>
+                  </ul>
+                </div>
+                <a href="#contact" onclick="event.stopPropagation()" class="w-full py-2.5 rounded-xl bg-white text-purple-800 font-bold text-xs text-center shadow-lg hover:bg-purple-50 transition">
+                  Inquire Now →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FLIP CARD 4: CARDIO & DIABETIC -->
+        <div class="scroll-anim reveal-3d delay-225 flip-card" onclick="toggleFlip(this)">
+          <div class="flip-inner">
+            <div class="flip-front border border-emerald-200/80 card-shadow bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80"
+                alt="Cardio & Diabetic Background"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-b from-white/92 via-white/85 to-emerald-50/90 backdrop-blur-[1px]"></div>
+
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between">
+                <div>
+                  <div class="w-12 h-12 rounded-2xl bg-emerald-100/90 border border-emerald-300 flex items-center justify-center text-emerald-600 mb-5 shadow-sm">
+                    <svg class="w-7 h-7" fill="none" viewBox="0 0 36 24" stroke="currentColor" stroke-width="2">
+                      <path class="ecg-line" stroke-linecap="round" stroke-linejoin="round" d="M2 12h7l3-7 4 14 4-10 3 3h11" />
+                    </svg>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-600">Continuous Wellness</span>
+                  <h3 class="font-display text-2xl font-bold text-slate-900 mt-1 mb-3">Cardio &amp; Diabetic</h3>
+                  <p class="text-sm text-slate-700 leading-relaxed">
+                    Reliable chronic-care therapies for blood pressure, cardiac health, diabetes management, and preventive nutrition.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-emerald-200/70 flex items-center justify-between text-xs">
+                  <span class="text-slate-600 font-medium">Daily Essentials</span>
+                  <span class="text-emerald-700 font-bold">Flip Details ↻</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-back border border-emerald-400 shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80"
+                alt="Cardio & Diabetic Back"
+                class="absolute inset-0 w-full h-full object-cover ken-burns"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-br from-emerald-700/92 via-teal-800/90 to-slate-900/95"></div>
+              <div class="relative z-10 p-6 sm:p-7 h-full flex flex-col justify-between text-white">
+                <div>
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-full bg-white/15 text-[10px] font-bold uppercase tracking-wider">Chronic Care</span>
+                    <span class="text-xs text-emerald-200">↺ Tap to flip</span>
+                  </div>
+                  <h4 class="font-display text-xl font-bold mb-3">Metabolic &amp; Heart Care</h4>
+                  <ul class="space-y-2 text-xs sm:text-sm text-emerald-100">
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span> Blood Pressure &amp; Cardiac Regimens</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span> Glycemic &amp; Insulin Support</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span> Lipid &amp; Preventive Supplements</li>
+                    <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span> Uninterrupted Refill Supply</li>
+                  </ul>
+                </div>
+                <a href="#contact" onclick="event.stopPropagation()" class="w-full py-2.5 rounded-xl bg-white text-emerald-800 font-bold text-xs text-center shadow-lg hover:bg-emerald-50 transition">
+                  Inquire Now →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== QUALITY & COMPLIANCE STANDARDS MATRIX ==================== -->
+  <section id="pipeline" class="scroll-mt-24 py-16 sm:py-24 bg-slate-50 relative border-t border-slate-200/70 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12 scroll-anim reveal-up">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-sky-600">Operational Benchmarks</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-2">Quality &amp; Distribution Standards</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterPipeline('all', this)" class="pipe-btn active px-3.5 sm:px-4 py-2 rounded-xl text-xs font-semibold bg-crimson-600 text-white shadow-sm transition">All Standards</button>
+          <button onclick="filterPipeline('Pharmaceuticals', this)" class="pipe-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Pharmaceuticals</button>
+          <button onclick="filterPipeline('Orthopaedics', this)" class="pipe-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Medical &amp; Ortho</button>
+          <button onclick="filterPipeline('Compliance', this)" class="pipe-btn px-3.5 sm:px-4 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Compliance</button>
+        </div>
+      </div>
+
+      <div id="pipeline-list" class="space-y-4"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT US SECTION (RIGHT BEFORE LOCATION MAP) ==================== -->
+  <section id="about-us" class="scroll-mt-24 py-16 sm:py-24 bg-white border-t border-slate-200/70 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+        <div class="lg:col-span-6 scroll-anim reveal-left">
+          <div class="anim-card media-zoom relative rounded-3xl overflow-hidden border border-slate-200 card-shadow h-[320px] sm:h-[420px] lg:h-[480px] bg-slate-100">
+            <img
+              src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1200&q=80"
+              alt="Devas Pharmaceuticals Care & Formulations"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent"></div>
+            <div class="absolute top-4 sm:top-5 left-4 sm:left-5 px-3.5 py-1.5 rounded-full glass-light text-xs font-bold text-crimson-700">
+              About Devas Pharmaceuticals
+            </div>
+            <div class="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6 text-white">
+              <div class="glass-light rounded-2xl p-3.5 sm:p-4 text-slate-900 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-crimson-600">Headquartered in Kolkata</span>
+                  <p class="font-display font-bold text-sm sm:text-base mt-0.5">Serving Patients, Clinics &amp; Communities</p>
+                </div>
+                <span class="px-3 py-1.5 rounded-xl bg-crimson-600 text-white text-xs font-bold shrink-0">Since 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-5 sm:space-y-6 scroll-anim reveal-right">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-crimson-600">About Us</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-tight">
+            Trusted Healthcare, Rooted in Quality &amp; Care.
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            <strong>Devas Pharmaceuticals Private Limited</strong> is a modern, quality-focused healthcare enterprise based in Prafulla Kanan, North 24 Parganas, West Bengal. Established with a clear dedication to patient wellbeing, we bridge the gap between certified pharmaceutical manufacturers and everyday healthcare needs.
+          </p>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            From life-saving prescription medicines and chronic-care formulations to specialized medical devices, orthopaedic supports, and therapeutic personal care, every product we handle undergoes strict batch verification and temperature-controlled storage.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 pt-2">
+            <div class="anim-card rounded-2xl bg-slate-50 border border-slate-200 p-4 card-shadow">
+              <div class="font-display font-bold text-crimson-600 text-lg">100%</div>
+              <div class="text-xs font-semibold text-slate-800 mt-0.5">Genuine Sourcing</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">Batch-verified medicines</div>
+            </div>
+            <div class="anim-card rounded-2xl bg-slate-50 border border-slate-200 p-4 card-shadow">
+              <div class="font-display font-bold text-sky-600 text-lg">Cold-Chain</div>
+              <div class="text-xs font-semibold text-slate-800 mt-0.5">Careful Storage</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">Temperature monitored</div>
+            </div>
+            <div class="anim-card rounded-2xl bg-slate-50 border border-slate-200 p-4 card-shadow">
+              <div class="font-display font-bold text-emerald-600 text-lg">Complete</div>
+              <div class="text-xs font-semibold text-slate-800 mt-0.5">Ortho &amp; Wellness</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">Medical &amp; personal care</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REGISTERED HEADQUARTERS & REACH (ANIMATED GOOGLE MAPS) ==================== -->
+  <section id="footprint" class="scroll-mt-24 py-16 sm:py-24 bg-slate-50 relative overflow-hidden border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <div class="lg:col-span-5 space-y-5 sm:space-y-6 z-10 scroll-anim reveal-left">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-crimson-600">Registered Headquarters &amp; Reach</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900">
+            Rooted in West Bengal. Connecting Healthcare.
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Explore our interactive Google Map or select a regional hub below to locate our Registered Office in North 24 Parganas and key supply corridors across India.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <button onclick="focusHub('kolkata', this)" class="hub-btn anim-card active text-left p-4 rounded-2xl bg-crimson-50 border border-crimson-300 shadow-sm">
+              <div class="text-xs font-bold text-crimson-600">Registered HQ</div>
+              <div class="font-display font-semibold text-slate-900 mt-0.5">Kolkata, WB</div>
+            </button>
+            <button onclick="focusHub('east', this)" class="hub-btn anim-card text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-slate-300 shadow-sm">
+              <div class="text-xs font-bold text-sky-600">Regional Reach</div>
+              <div class="font-display font-semibold text-slate-900 mt-0.5">East &amp; North East</div>
+            </button>
+            <button onclick="focusHub('west', this)" class="hub-btn anim-card text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-slate-300 shadow-sm">
+              <div class="text-xs font-bold text-emerald-600">Sourcing Hub</div>
+              <div class="font-display font-semibold text-slate-900 mt-0.5">West India</div>
+            </button>
+            <button onclick="focusHub('south', this)" class="hub-btn anim-card text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-slate-300 shadow-sm">
+              <div class="text-xs font-bold text-amber-600">Pharma Corridor</div>
+              <div class="font-display font-semibold text-slate-900 mt-0.5">South India</div>
+            </button>
+          </div>
+
+          <div id="hub-detail" class="bg-white rounded-2xl p-5 border border-slate-200 card-shadow anim-card">
+            <h4 id="hub-title" class="font-display font-bold text-base sm:text-lg text-slate-900">Kolkata HQ — North 24 Parganas, West Bengal</h4>
+            <p id="hub-desc" class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+              Registered Office: Fl No-D/4, 3rd Fl, AF-119, Indrajit Apartment, Prafulla Kanan, North 24 Parganas, West Bengal - 700101.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 scroll-anim reveal-zoom">
+          <div class="relative rounded-3xl overflow-hidden border border-slate-200 bg-white map-animated-frame h-[420px] sm:h-[480px] lg:h-[540px] group">
+
+            <div class="absolute top-3 sm:top-4 left-3 sm:left-4 right-3 sm:right-4 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+              <div class="glass-light px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl shadow-md flex items-center gap-2 pointer-events-auto">
+                <span class="relative flex h-2.5 w-2.5 shrink-0">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-crimson-500 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-crimson-600"></span>
+                </span>
+                <span id="map-badge-text" class="text-[11px] sm:text-xs font-bold text-slate-900">Prafulla Kanan • PIN 700101</span>
+              </div>
+
+              <div class="glass-light p-1 rounded-xl shadow-md flex items-center gap-1 pointer-events-auto">
+                <button onclick="setMapType('m', this)" class="map-type-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-semibold bg-crimson-600 text-white transition">Map</button>
+                <button onclick="setMapType('k', this)" class="map-type-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-semibold text-slate-700 hover:bg-slate-100 transition">Satellite</button>
+              </div>
+            </div>
+
+            <iframe
+              id="google-map-frame"
+              title="Devas Pharmaceuticals Private Limited Location Map"
+              class="w-full h-full border-0 transition-opacity duration-500"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Prafulla%20Kanan,%20Kestopur,%20Kolkata,%20West%20Bengal%20700101&t=m&z=15&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen
+            ></iframe>
+
+            <div class="absolute bottom-3 sm:bottom-4 left-3 sm:left-4 right-3 sm:right-4 z-20 pointer-events-none">
+              <div class="glass-light rounded-2xl p-3 sm:p-4 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 pointer-events-auto animate-float">
+                <div class="flex items-start gap-2.5 sm:gap-3 min-w-0">
+                  <div class="relative w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-crimson-50 border border-crimson-200 text-crimson-600 flex items-center justify-center shrink-0">
+                    <span class="absolute inset-0 rounded-xl bg-crimson-400/20 animate-pulse-ring"></span>
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-bold text-xs sm:text-sm text-slate-900 truncate">Devas Pharmaceuticals Pvt. Ltd.</div>
+                    <div id="map-address-line" class="text-[11px] sm:text-xs text-slate-600 truncate">Fl No-D/4, AF-119, Indrajit Apartment, Prafulla Kanan, WB 700101</div>
+                  </div>
+                </div>
+                <a
+                  id="map-directions-link"
+                  href="https://www.google.com/maps/search/?api=1&query=Prafulla+Kanan+Kestopur+Kolkata+West+Bengal+700101"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-semibold shadow-md transition"
+                >
+                  <span>Directions</span>
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT & INQUIRY ==================== -->
+  <section id="contact" class="scroll-mt-24 py-16 sm:py-24 bg-white border-t border-slate-200/70 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
+
+        <div class="lg:col-span-5 scroll-anim reveal-left">
+          <div class="anim-card bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow h-full flex flex-col justify-between space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-crimson-600">Connect With Us</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 mt-2">Devas Pharmaceuticals Pvt. Ltd.</h2>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Reach out for pharmaceutical inquiries, orthopaedic &amp; medical product partnerships, or general correspondence.
+              </p>
+            </div>
+
+            <div class="space-y-4 text-sm">
+              <div class="p-4 rounded-2xl bg-white border border-slate-200">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Official Email</span>
+                <a href="mailto:devaspharmaceuticals@gmail.com" class="block font-semibold text-crimson-600 hover:underline mt-0.5 break-all">
+                  devaspharmaceuticals@gmail.com
+                </a>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-slate-200">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Registered Office</span>
+                <p class="font-medium text-slate-800 mt-0.5 leading-relaxed">
+                  Fl No-D/4, 3rd Fl, AF-119, Indrajit Apartment, Prafulla Kanan, North 24 Parganas, West Bengal, India - 700101
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 scroll-anim reveal-right">
+          <form onsubmit="event.preventDefault(); document.getElementById('form-status').classList.remove('hidden');" class="anim-card bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow h-full space-y-5">
+            <h3 class="font-display text-2xl font-bold text-slate-900">Send an Inquiry</h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1.5">Your Name</label>
+                <input type="text" required placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-crimson-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1.5">Email or Phone</label>
+                <input type="text" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-crimson-500" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1.5">Subject</label>
+              <select class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-crimson-500">
+                <option>Pharmaceutical Supply &amp; Formulations</option>
+                <option>Medical &amp; Orthopaedic Goods</option>
+                <option>Personal Care &amp; Toiletries</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1.5">Message</label>
+              <textarea rows="3" required placeholder="How can Devas Pharmaceuticals assist you?" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-sm focus:outline-none focus:border-crimson-500"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white font-semibold text-sm shadow-lg shadow-crimson-600/20 transition">
+                Submit Inquiry
+              </button>
+              <span id="form-status" class="hidden text-xs font-semibold text-emerald-600">
+                ✓ Inquiry prepared! You can also email devaspharmaceuticals@gmail.com directly.
+              </span>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slate-100 border-t border-slate-200 pt-14 sm:pt-16 pb-10 text-slate-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 pb-10 sm:pb-12 border-b border-slate-200">
+        <div class="space-y-4">
+          <!-- Transparent Footer Logo + Brand Info Always Beside It -->
+          <div class="flex items-center gap-3 bg-transparent">
+            <div class="w-12 h-12 flex items-center justify-center shrink-0 bg-transparent">
+              <img
+                src="logo.png"
+                alt="Devas Pharmaceuticals Logo"
+                class="w-full h-full object-contain bg-transparent"
+                onerror="this.style.display='none'; document.getElementById('footer-logo-svg').classList.remove('hidden');"
+              />
+              <svg id="footer-logo-svg" class="hidden w-full h-full bg-transparent" viewBox="0 0 100 100" fill="none">
+                <defs>
+                  <linearGradient id="devasGoldFoot" x1="15" y1="10" x2="85" y2="90" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#fef08a" />
+                    <stop offset="50%" stop-color="#fbbf24" />
+                    <stop offset="100%" stop-color="#d97706" />
+                  </linearGradient>
+                  <linearGradient id="devasRedFoot" x1="20" y1="15" x2="80" y2="85" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ef4444" />
+                    <stop offset="50%" stop-color="#c8102e" />
+                    <stop offset="100%" stop-color="#7f1d1d" />
+                  </linearGradient>
+                </defs>
+                <circle cx="50" cy="13.5" r="4.4" fill="url(#devasGoldFoot)" />
+                <rect x="48.1" y="17" width="3.8" height="71" rx="1.9" fill="url(#devasRedFoot)" stroke="url(#devasGoldFoot)" stroke-width="1.2" />
+                <path d="M48 24 C37 13 22 14 13 22 C19 23.5 23 25.5 19 27.5 C25 27.5 29 28.5 25 30.5 C32 30.5 40 29 48 27.5 Z" fill="url(#devasRedFoot)" stroke="url(#devasGoldFoot)" stroke-width="1.4" />
+                <path d="M52 24 C63 13 78 14 87 22 C81 23.5 77 25.5 81 27.5 C75 27.5 71 28.5 75 30.5 C68 30.5 60 29 52 27.5 Z" fill="url(#devasRedFoot)" stroke="url(#devasGoldFoot)" stroke-width="1.4" />
+                <path d="M46 31 C38 31 37 39 46 43 C56 47 57 57 46 62 C38 66 39 74 47 78 C53 81 52 86 48 88" stroke="url(#devasGoldFoot)" stroke-width="4.8" stroke-linecap="round" />
+                <path d="M54 31 C62 31 63 39 54 43 C44 47 43 57 54 62 C62 66 61 74 53 78 C47 81 48 86 52 88" stroke="url(#devasGoldFoot)" stroke-width="4.8" stroke-linecap="round" />
+                <path d="M46 31 C38 31 37 39 46 43 C56 47 57 57 46 62 C38 66 39 74 47 78 C53 81 52 86 48 88" stroke="url(#devasRedFoot)" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M54 31 C62 31 63 39 54 43 C44 47 43 57 54 62 C62 66 61 74 53 78 C47 81 48 86 52 88" stroke="url(#devasRedFoot)" stroke-width="2.5" stroke-linecap="round" />
+                <g transform="rotate(-22 50 58)">
+                  <rect x="16" y="54.5" width="68" height="6.8" rx="3" fill="url(#devasGoldFoot)" stroke="#92400e" stroke-width="0.9" />
+                  <rect x="23" y="54.5" width="5.5" height="6.8" fill="#c8102e" />
+                  <rect x="65" y="54.5" width="6.5" height="6.8" fill="#c8102e" />
+                </g>
+              </svg>
+            </div>
+            <div>
+              <span class="font-serifbrand font-black text-lg block leading-tight devas-wordmark">DEVAS</span>
+              <span class="text-[9.5px] font-bold uppercase tracking-wider text-amber-600 block">PHARMACEUTICALS PVT. LTD.</span>
+              <span class="text-[9.5px] font-semibold text-slate-700 block">— Quality | Excellence | Trust —</span>
+            </div>
+          </div>
+          <p class="text-xs leading-relaxed text-slate-500">
+            Established in November 2026 • Headquartered in North 24 Parganas, West Bengal. Focused on pharmaceuticals, medical &amp; orthopaedic goods, and personal care.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-semibold text-slate-900 text-sm mb-4">Company</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#vision-mission" class="hover:text-crimson-600 transition">Vision &amp; Mission</a></li>
+            <li><a href="#media-hub" class="hover:text-crimson-600 transition">Healthcare Showcase</a></li>
+            <li><a href="#about-us" class="hover:text-crimson-600 transition">About Us</a></li>
+            <li><a href="#footprint" class="hover:text-crimson-600 transition">Kolkata HQ Map</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-semibold text-slate-900 text-sm mb-4">Offerings</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#therapies" class="hover:text-crimson-600 transition">Pharmaceuticals</a></li>
+            <li><a href="#therapies" class="hover:text-crimson-600 transition">Medical &amp; Orthopaedic Goods</a></li>
+            <li><a href="#therapies" class="hover:text-crimson-600 transition">Personal &amp; Derm Care</a></li>
+            <li><a href="#pipeline" class="hover:text-crimson-600 transition">Quality Standards</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-semibold text-slate-900 text-sm mb-4">Registered Office</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Fl No-D/4, 3rd Fl, AF-119, Indrajit Apartment, Prafulla Kanan, North 24 Parganas, West Bengal, India - 700101
+          </p>
+          <a href="mailto:devaspharmaceuticals@gmail.com" class="inline-block mt-2 text-xs font-semibold text-crimson-600 hover:underline break-all">
+            devaspharmaceuticals@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[11px] text-slate-500">
+        <p>
+          Medical Disclaimer: Content on this corporate site is for general informational purposes only and is not a substitute for professional medical advice.
+        </p>
+        <p class="shrink-0">© 2026 Devas Pharmaceuticals Private Limited.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE VIDEO MODAL PLAYER ==================== -->
+  <div id="videoModal" onclick="if(event.target === this) openVideoModal()" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white rounded-2xl sm:rounded-3xl w-full max-w-3xl overflow-hidden border border-slate-200 shadow-2xl">
+      <div class="flex items-center justify-between gap-3 px-4 sm:px-6 py-3.5 sm:py-4 border-b border-slate-200">
+        <div class="min-w-0">
+          <span class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-crimson-600">Healthcare Showcase Film</span>
+          <h4 class="font-display font-bold text-sm sm:text-base text-slate-900 truncate">Devas Pharmaceuticals — Commitment to Clinical Quality</h4>
+        </div>
+        <button onclick="openVideoModal()" class="shrink-0 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold">Close ✕</button>
+      </div>
+      <div class="relative aspect-video bg-slate-900 flex items-center justify-center overflow-hidden">
+        <video id="modal-video-player" controls muted loop playsinline class="w-full h-full object-cover">
+          <source src="https://assets.mixkit.co/videos/46747/46747-720.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SEARCH MODAL ==================== -->
+  <div id="searchModal" onclick="if(event.target === this) openSearchModal()" class="hidden fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm flex items-start justify-center pt-20 sm:pt-28 px-4">
+    <div class="bg-white rounded-2xl w-full max-w-xl p-5 sm:p-6 border border-slate-200 shadow-2xl">
+      <div class="flex items-center justify-between mb-4 gap-2">
+        <span class="font-display font-semibold text-sm sm:text-base text-slate-900">Search Devas Pharmaceuticals</span>
+        <button onclick="openSearchModal()" class="text-slate-500 hover:text-slate-900 text-xs sm:text-sm font-medium shrink-0">ESC / Close</button>
+      </div>
+      <input type="text" placeholder="Search About Us, Pharmaceuticals, Orthopaedic Goods..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-crimson-500" />
+      <div class="mt-4 flex flex-wrap gap-2 text-xs">
+        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">About Devas Pharma</span>
+        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Pharmaceuticals</span>
+        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Orthopaedic Goods</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: VIDEO CAROUSEL, VISION CANVAS, SCROLL ANIMATIONS & GOOGLE MAPS ==================== -->
+  <script>
+    // 0. Flip Card Touch Handler
+    function toggleFlip(card) {
+      if (!window.matchMedia('(hover: hover)').matches) {
+        card.classList.toggle('is-flipped');
+      }
+    }
+
+    // 1. HERO VIDEO BACKGROUND CAROUSEL ENGINE
+    (function initHeroVideoCarousel() {
+      const slides = document.querySelectorAll('.hero-slide');
+      const tabBtns = document.querySelectorAll('.hero-tab-btn');
+      const progressBar = document.getElementById('slide-progress-bar');
+      const counterEl = document.getElementById('slide-counter');
+      const titleEl = document.getElementById('slide-title');
+      const descEl = document.getElementById('slide-desc');
+      const iconPause = document.getElementById('icon-pause');
+      const iconPlay = document.getElementById('icon-play');
+
+      document.querySelectorAll('.hero-bg-video').forEach(vid => {
+        if (vid.readyState >= 2) vid.classList.remove('opacity-0');
+      });
+
+      const slideMeta = [
+        {
+          title: "Pharmaceuticals & Formulations",
+          desc: "Delivering authentic, quality-assured medicines and clinical healthcare solutions."
+        },
+        {
+          title: "Medical & Clinical Supplies",
+          desc: "Supporting clinics, practitioners, and households across West Bengal."
+        },
+        {
+          title: "Orthopaedic & Personal Care",
+          desc: "Reliable orthopaedic supports, surgical goods, and therapeutic personal care."
+        }
+      ];
+
+      let currentIndex = 0;
+      let isPlaying = true;
+      const slideDuration = 6000;
+      let elapsed = 0;
+      let lastTick = performance.now();
+
+      function showSlide(index) {
+        currentIndex = (index + slides.length) % slides.length;
+        elapsed = 0;
+
+        slides.forEach((s, i) => {
+          s.classList.toggle('active', i === currentIndex);
+          const vid = s.querySelector('video');
+          if (vid) {
+            if (i === currentIndex && isPlaying) {
+              try { vid.currentTime = 0; vid.play().catch(() => {}); } catch {}
+            } else {
+              try { vid.pause(); } catch {}
+            }
+          }
+        });
+
+        tabBtns.forEach((btn, i) => {
+          if (i === currentIndex) {
+            btn.classList.add('bg-crimson-600', 'text-white', 'shadow-sm');
+            btn.classList.remove('bg-slate-100', 'text-slate-700');
+          } else {
+            btn.classList.remove('bg-crimson-600', 'text-white', 'shadow-sm');
+            btn.classList.add('bg-slate-100', 'text-slate-700');
+          }
+        });
+
+        counterEl.innerText = `0${currentIndex + 1} / 0${slides.length}`;
+        titleEl.innerText = slideMeta[currentIndex].title;
+        descEl.innerText = slideMeta[currentIndex].desc;
+        progressBar.style.width = '0%';
+      }
+
+      window.goToHeroSlide = (index) => showSlide(index);
+      window.nextHeroSlide = () => showSlide(currentIndex + 1);
+      window.prevHeroSlide = () => showSlide(currentIndex - 1);
+      window.toggleCarouselPlay = () => {
+        isPlaying = !isPlaying;
+        iconPause.classList.toggle('hidden', !isPlaying);
+        iconPlay.classList.toggle('hidden', isPlaying);
+        const activeVid = slides[currentIndex].querySelector('video');
+        if (activeVid) {
+          if (isPlaying) activeVid.play().catch(() => {});
+          else activeVid.pause();
+        }
+      };
+
+      function tickCarousel(now) {
+        const dt = now - lastTick;
+        lastTick = now;
+        if (isPlaying) {
+          elapsed += dt;
+          const pct = Math.min(100, (elapsed / slideDuration) * 100);
+          progressBar.style.width = `${pct}%`;
+          if (elapsed >= slideDuration) showSlide(currentIndex + 1);
+        }
+        requestAnimationFrame(tickCarousel);
+      }
+      requestAnimationFrame(tickCarousel);
+
+      const ambCanvas = document.getElementById('hero-ambient-canvas');
+      const ctx = ambCanvas.getContext('2d');
+      let dots = [];
+
+      function resizeAmb() {
+        ambCanvas.width = window.innerWidth;
+        ambCanvas.height = window.innerHeight;
+        const count = window.innerWidth < 640 ? 18 : 34;
+        dots = Array.from({ length: count }, () => ({
+          x: Math.random() * ambCanvas.width,
+          y: Math.random() * ambCanvas.height,
+          r: Math.random() * 4 + 2,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          color: Math.random() > 0.5 ? 'rgba(200, 16, 46, 0.14)' : 'rgba(2, 132, 199, 0.14)'
+        }));
+      }
+      resizeAmb();
+      window.addEventListener('resize', resizeAmb);
+
+      function drawAmb() {
+        ctx.clearRect(0, 0, ambCanvas.width, ambCanvas.height);
+        dots.forEach(d => {
+          d.x += d.vx;
+          d.y += d.vy;
+          if (d.x < 0 || d.x > ambCanvas.width) d.vx *= -1;
+          if (d.y < 0 || d.y > ambCanvas.height) d.vy *= -1;
+          ctx.beginPath();
+          ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+          ctx.fillStyle = d.color;
+          ctx.fill();
+        });
+        requestAnimationFrame(drawAmb);
+      }
+      drawAmb();
+    })();
+
+    // 1B. COLOURFUL MOLECULAR CONSTELLATION CANVAS IN #vision-mission
+    (function initVisionBgCanvas() {
+      const canvas = document.getElementById('vision-bg-canvas');
+      const section = document.getElementById('vision-mission');
+      const ctx = canvas.getContext('2d');
+      const palette = [
+        'rgba(225, 29, 72, 0.35)',
+        'rgba(2, 132, 199, 0.35)',
+        'rgba(124, 58, 237, 0.30)',
+        'rgba(16, 185, 129, 0.32)',
+        'rgba(245, 158, 11, 0.30)'
+      ];
+      let nodes = [];
+
+      function resizeVision() {
+        canvas.width = section.clientWidth;
+        canvas.height = section.clientHeight;
+        const count = window.innerWidth < 640 ? 18 : 34;
+        nodes = Array.from({ length: count }, (_, i) => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 4.5 + 2.5,
+          vx: (Math.random() - 0.5) * 0.55,
+          vy: (Math.random() - 0.5) * 0.55,
+          color: palette[i % palette.length]
+        }));
+      }
+      resizeVision();
+      window.addEventListener('resize', resizeVision);
+
+      function drawVision() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx;
+          a.y += a.vy;
+          if (a.x < 0 || a.x > canvas.width) a.vx *= -1;
+          if (a.y < 0 || a.y > canvas.height) a.vy *= -1;
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dist = Math.hypot(a.x - b.x, a.y - b.y);
+            if (dist < 150) {
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(148, 163, 184, ${0.22 * (1 - dist / 150)})`;
+              ctx.lineWidth = 1;
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          ctx.fillStyle = a.color;
+          ctx.fill();
+        }
+        requestAnimationFrame(drawVision);
+      }
+      drawVision();
+    })();
+
+    // 2. Scroll Progress Bar + Parallax Rings + Scroll-Spy Navbar
+    const parallaxEls = document.querySelectorAll('[data-parallax]');
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    let currentScrollY = window.scrollY;
+
+    window.addEventListener('scroll', () => {
+      currentScrollY = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (currentScrollY / docHeight) * 100 : 0;
+      document.getElementById('scroll-progress').style.width = `${progress}%`;
+
+      if (window.innerWidth >= 640) {
+        parallaxEls.forEach(el => {
+          const speed = parseFloat(el.getAttribute('data-parallax'));
+          el.style.transform = `translateY(${currentScrollY * speed}px) rotate(${currentScrollY * 0.03}deg)`;
+        });
+      }
+
+      let activeId = '';
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 160;
+        if (currentScrollY >= top) activeId = sec.getAttribute('id');
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active-nav', link.getAttribute('href') === `#${activeId}`);
+      });
+    }, { passive: true });
+
+    // 3. Modals & Menu
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+    function openSearchModal() {
+      document.getElementById('searchModal').classList.toggle('hidden');
+    }
+
+    function openVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const player = document.getElementById('modal-video-player');
+      modal.classList.toggle('hidden');
+      if (!modal.classList.contains('hidden')) {
+        player.currentTime = 0;
+        player.play().catch(() => {});
+      } else {
+        player.pause();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.getElementById('searchModal').classList.add('hidden');
+        document.getElementById('videoModal').classList.add('hidden');
+        document.getElementById('modal-video-player').pause();
+      }
+    });
+
+    // 4. Scroll-to-View Observer
+    function animateCounter(counter) {
+      if (counter.dataset.counted === "true") return;
+      counter.dataset.counted = "true";
+      const target = +counter.getAttribute('data-target');
+      let current = 0;
+      const step = Math.max(1, Math.ceil(target / 45));
+      const update = () => {
+        current += step;
+        if (current < target) {
+          counter.innerText = current;
+          requestAnimationFrame(update);
+        } else {
+          counter.innerText = target;
+        }
+      };
+      update();
+    }
+
+    const scrollObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          entry.target.querySelectorAll('.counter').forEach(animateCounter);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -20px 0px' });
+
+    function observeScrollElements() {
+      document.querySelectorAll('.scroll-anim').forEach(el => scrollObserver.observe(el));
+    }
+    observeScrollElements();
+
+    // 5. 3D Perspective Tilt Cards (Desktop fine pointer only)
+    if (window.matchMedia('(pointer: fine)').matches) {
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -8;
+          const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 8;
+          card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+          card.style.setProperty('--mouse-x', `${x}px`);
+          card.style.setProperty('--mouse-y', `${y}px`);
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = `rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+        });
+      });
+    }
+
+    // 6. Interactive Quality & Distribution Matrix
+    const pipelineData = [
+      { code: "QA-01", category: "Pharmaceuticals", mechanism: "100% Batch & Expiry Traceability", indication: "Prescription & OTC Formulations Verification", phase: "Verified", progress: 100, color: "bg-sky-600" },
+      { code: "CC-02", category: "Pharmaceuticals", mechanism: "Controlled Temperature & Cold-Chain Storage", indication: "Biologics, Vaccines & Sensitive Therapies", phase: "Active Standard", progress: 96, color: "bg-sky-600" },
+      { code: "MO-03", category: "Orthopaedics", mechanism: "Certified Medical & Orthopaedic Aids", indication: "Braces, Supports, Surgical & Diagnostic Goods", phase: "Clinical Grade", progress: 94, color: "bg-crimson-600" },
+      { code: "PC-04", category: "Orthopaedics", mechanism: "Dermatology & Therapeutic Toiletries", indication: "Approved Skin, Hygiene & Care Formulations", phase: "Quality Checked", progress: 92, color: "bg-purple-600" },
+      { code: "RG-05", category: "Compliance", mechanism: "Statutory & Healthcare Governance", indication: "Pharmaceutical, Medical & Orthopaedic Distribution Norms", phase: "Compliant", progress: 100, color: "bg-emerald-600" }
+    ];
+
+    function renderPipeline(filter = 'all', immediate = false) {
+      const container = document.getElementById('pipeline-list');
+      const items = filter === 'all' ? pipelineData : pipelineData.filter(d => d.category === filter);
+      container.innerHTML = items.map((item, idx) => `
+        <div class="scroll-anim reveal-3d ${immediate ? 'in-view' : ''} anim-card bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 card-shadow grid md:grid-cols-12 gap-3 md:gap-4 items-center" style="transition-delay: ${idx * 80}ms;">
+          <div class="md:col-span-2 flex md:block items-center justify-between">
+            <span class="font-display font-bold text-base sm:text-lg text-slate-900">${item.code}</span>
+            <span class="block text-xs text-slate-500 font-medium">${item.category}</span>
+          </div>
+          <div class="md:col-span-4">
+            <div class="text-sm font-semibold text-slate-800">${item.mechanism}</div>
+            <div class="text-xs text-slate-500 mt-0.5">${item.indication}</div>
+          </div>
+          <div class="md:col-span-4">
+            <div class="flex justify-between text-xs mb-1.5">
+              <span class="text-slate-500">Compliance Readiness</span>
+              <span class="font-bold text-slate-900">${item.phase}</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
+              <div class="pipeline-bar-fill h-full ${item.color} rounded-full" style="--target-width: ${item.progress}%;"></div>
+            </div>
+          </div>
+          <div class="md:col-span-2 md:text-right pt-1 md:pt-0">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
+              Active
+            </span>
+          </div>
+        </div>
+      `).join('');
+      if (!immediate) observeScrollElements();
+    }
+
+    function filterPipeline(category, btn) {
+      document.querySelectorAll('.pipe-btn').forEach(b => {
+        b.classList.remove('bg-crimson-600', 'text-white', 'shadow-sm');
+        b.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+      });
+      btn.classList.add('bg-crimson-600', 'text-white', 'shadow-sm');
+      btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+      renderPipeline(category, true);
+    }
+    renderPipeline('all', false);
+
+    // 7. ANIMATED INTERACTIVE GOOGLE MAPS CONTROLLER
+    (function initGoogleMapsHub() {
+      const mapFrame = document.getElementById('google-map-frame');
+      const badgeEl = document.getElementById('map-badge-text');
+      const addrLineEl = document.getElementById('map-address-line');
+      const dirLinkEl = document.getElementById('map-directions-link');
+
+      const hubs = {
+        kolkata: {
+          query: "Prafulla Kanan, Kestopur, Kolkata, West Bengal 700101",
+          zoom: 15,
+          badge: "Prafulla Kanan • PIN 700101",
+          title: "Kolkata HQ — North 24 Parganas, West Bengal",
+          desc: "Registered Office: Fl No-D/4, 3rd Fl, AF-119, Indrajit Apartment, Prafulla Kanan, North 24 Parganas, West Bengal - 700101.",
+          shortAddr: "Fl No-D/4, AF-119, Indrajit Apartment, Prafulla Kanan, WB 700101"
+        },
+        east: {
+          query: "Kolkata, West Bengal, India",
+          zoom: 10,
+          badge: "East & North-East Network",
+          title: "East & North-East Regional Corridor",
+          desc: "Serving healthcare institutions, retail pharmacies, and community care across West Bengal and neighboring eastern states.",
+          shortAddr: "Regional Distribution Network • West Bengal & Eastern India"
+        },
+        west: {
+          query: "Mumbai, Maharashtra, India",
+          zoom: 10,
+          badge: "Western Sourcing Corridor",
+          title: "West & Central India Pharma Corridors",
+          desc: "Sourcing certified pharmaceutical formulations, medical consumables, and orthopaedic equipment from leading hubs.",
+          shortAddr: "Formulation & Medical Supply Partner Corridor • West India"
+        },
+        south: {
+          query: "Hyderabad, Telangana, India",
+          zoom: 10,
+          badge: "Southern Pharma Hub",
+          title: "South & North India Manufacturing Links",
+          desc: "Connected to India's major bulk-drug, formulation, and medical device manufacturing centers.",
+          shortAddr: "Pharmaceutical Manufacturing & Sourcing Links • India"
+        }
+      };
+
+      let currentHubKey = 'kolkata';
+      let currentMapType = 'm';
+
+      function updateMap() {
+        const hub = hubs[currentHubKey];
+        const encoded = encodeURIComponent(hub.query);
+        mapFrame.style.opacity = '0.35';
+        setTimeout(() => {
+          mapFrame.src = `https://maps.google.com/maps?q=${encoded}&t=${currentMapType}&z=${hub.zoom}&ie=UTF8&iwloc=&output=embed`;
+          mapFrame.onload = () => { mapFrame.style.opacity = '1'; };
+        }, 180);
+
+        badgeEl.innerText = hub.badge;
+        addrLineEl.innerText = hub.shortAddr;
+        dirLinkEl.href = `https://www.google.com/maps/search/?api=1&query=${encoded}`;
+      }
+
+      window.focusHub = (key, btn) => {
+        currentHubKey = key;
+        document.getElementById('hub-title').innerText = hubs[key].title;
+        document.getElementById('hub-desc').innerText = hubs[key].desc;
+
+        document.querySelectorAll('.hub-btn').forEach(b => {
+          b.classList.remove('bg-crimson-50', 'border-crimson-300');
+          b.classList.add('bg-white', 'border-slate-200');
+        });
+        btn.classList.add('bg-crimson-50', 'border-crimson-300');
+        btn.classList.remove('bg-white', 'border-slate-200');
+        updateMap();
+      };
+
+      window.setMapType = (type, btn) => {
+        currentMapType = type;
+        document.querySelectorAll('.map-type-btn').forEach(b => {
+          b.classList.remove('bg-crimson-600', 'text-white');
+          b.classList.add('text-slate-700', 'hover:bg-slate-100');
+        });
+        btn.classList.add('bg-crimson-600', 'text-white');
+        btn.classList.remove('text-slate-700', 'hover:bg-slate-100');
+        updateMap();
+      };
+    })();
+  </script>
+</body>
+</html>
